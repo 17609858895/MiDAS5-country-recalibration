@@ -20,6 +20,7 @@ Use Python 3.12 in an isolated environment and install `requirements.txt`. Some 
 4. `06_shift_aware_stacking.py`, `07_cross_primer.py`, `08_fewshot_recalibration.py`, `09_taxonomic_resolution.py`: stacking, primer transfer, few-label correction and resolution comparisons.
 5. `10b_fewshot_conformal.py`: prediction intervals after recalibration; run after 08. `11_shap_shortcut.py` through `14_recovery_hierarchy_simpson.py`: interpretation, shrinkage, operating-state classification and country-scale diagnostics.
 6. `16_run_offsets.py`, `17_label_budget.py`: sequencing-run comparisons and variance-based budgets. Run `15_supplementary_tables.py` after the analyses to assemble the supplementary workbook.
+7. `19_country_scaling.py`, `20_label_selection.py`: refit on random subsets of training countries to compare a larger survey with local labels, and compare community-balanced with simple random label selection; run after 08 and 17. Both read the SRT shrinkage components from `results/label_budget_srt_components_per_fold.csv`, supplied with the supplementary analysis package.
 
 For each entry above, prepend `python scripts/`. Intermediate predictions and fitted-result objects are written to `results/`. Existing files may be replaced when analyses are repeated.
 
